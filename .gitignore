@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+runs/*/final/
+runs/*/checkpoint-*/
+hf_cache/
+envs/
+*.log

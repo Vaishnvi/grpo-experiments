@@ -1,0 +1,17 @@
+{
+  "student": "Qwen/Qwen2.5-1.5B-Instruct",
+  "teacher": "Qwen/Qwen2.5-7B-Instruct",
+  "init_adapter": null,
+  "out": "runs",
+  "tag": "opd",
+  "n_train": 2000,
+  "max_steps": 200,
+  "batch": 8,
+  "grad_accum": 2,
+  "lr": 1e-05,
+  "max_completion": 400,
+  "temperature": 1.0,
+  "beta": 1.0,
+  "lora_r": 16,
+  "seed": 0
+}

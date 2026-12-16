@@ -1,0 +1,19 @@
+{
+  "run": "with_penalty",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "out": "runs",
+  "n_train": 2000,
+  "max_steps": 300,
+  "num_generations": 8,
+  "batch": 8,
+  "grad_accum": 2,
+  "lr": 1e-05,
+  "max_completion": 400,
+  "beta": 0.0,
+  "lam": 0.1,
+  "trunc_penalty": 0.5,
+  "lora_r": 16,
+  "use_vllm": false,
+  "seed": 0,
+  "tag": "lam0.1"
+}

@@ -1,0 +1,11 @@
+{
+  "prompts": 2000,
+  "samples_per_prompt": 2,
+  "teacher_tokens_generated": 1168217,
+  "samples": 4000,
+  "correct_samples": 3448,
+  "teacher_accuracy": 0.862,
+  "minutes": 29.156897540887197,
+  "temperature": 0.7,
+  "top_p": 0.95
+}
